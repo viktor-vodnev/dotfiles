@@ -16,4 +16,4 @@ command -v helm >/dev/null 2>&1 && source <(helm completion bash)
 command -v tenv >/dev/null 2>&1 && source <(tenv completion bash)
 
 # LogCLI (uses the docker wrapper defined in 03_functions.sh)
-command -v logcli >/dev/null 2>&1 && eval "$(logcli --completion-script-bash 2>/dev/null)"
+# command -v logcli >/dev/null 2>&1 && eval "$(logcli --completion-script-bash 2>/dev/null)"

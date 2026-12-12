@@ -17,7 +17,7 @@ jq() {
 
 # Run hadolint in docker container
 hadolint() {
-  docker run --rm -i hadolint/hadolint hadolint "$@" 
+  docker run --rm -i hadolint/hadolint hadolint "$@"
 }
 
 # Run shellcheck in docker container
@@ -46,6 +46,8 @@ kustomize() {
 # }
 
 # Run LogCLI in docker container
-logcli() {
-  docker run --rm -i --network host -w /workdir -v "${PWD}:/workdir" grafana/logcli:3.6.7 "$@"
-}
+# Disabled: its completion setup started a container on every shell startup,
+# because command -v logcli always matches the function
+# logcli() {
+#   docker run --rm -i --network host -w /workdir -v "${PWD}:/workdir" grafana/logcli:3.6.7 "$@"
+# }

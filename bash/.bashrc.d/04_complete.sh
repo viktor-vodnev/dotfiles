@@ -1,19 +1,19 @@
 # complete.sh
 
 # GH CLI
-eval "$(gh completion -s bash)"
+command -v gh >/dev/null 2>&1 && eval "$(gh completion -s bash)"
 
 # AWS CLI 2
-complete -C '/usr/local/bin/aws_completer' aws
+command -v aws_completer >/dev/null 2>&1 && complete -C aws_completer aws
 
 # kubectl
-source <(kubectl completion bash)
+command -v kubectl >/dev/null 2>&1 && source <(kubectl completion bash)
 
 # Helm
-source <(helm completion bash)
+command -v helm >/dev/null 2>&1 && source <(helm completion bash)
 
 # tenv
-source <(tenv completion bash)
+command -v tenv >/dev/null 2>&1 && source <(tenv completion bash)
 
-# LogCLI
-eval "$(logcli --completion-script-bash)"
+# LogCLI (uses the docker wrapper defined in 03_functions.sh)
+command -v logcli >/dev/null 2>&1 && eval "$(logcli --completion-script-bash 2>/dev/null)"

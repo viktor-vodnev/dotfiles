@@ -17,7 +17,7 @@ jq() {
 
 # Run hadolint in docker container
 hadolint() {
-  docker run --rm -i hadolint/hadolint hadolint "$@" 
+  docker run --rm -i hadolint/hadolint hadolint "$@"
 }
 
 # Run shellcheck in docker container

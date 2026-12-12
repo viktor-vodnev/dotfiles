@@ -6,6 +6,12 @@ case $- in
       *) return;;
 esac
 
+# Source global definitions. Fedora needs an explicit source of /etc/bashrc;
+# on Ubuntu and derivatives /etc/bash.bashrc is loaded automatically by bash.
+if [ -f /etc/bashrc ]; then
+    . /etc/bashrc
+fi
+
 # User specific environment
 case ":$PATH:" in
     *":$HOME/.local/bin:"*) ;;
@@ -32,6 +38,10 @@ HISTFILESIZE=2000
 
 # Show timestamps in history output
 HISTTIMEFORMAT="%Y-%m-%d %T "
+
+# Check the window size after each command and, if necessary,
+# update the values of LINES and COLUMNS
+shopt -s checkwinsize
 
 # make less more friendly for non-text input files, see lesspipe(1)
 [ -x /usr/bin/lesspipe ] && eval "$(SHELL=/bin/sh lesspipe)"

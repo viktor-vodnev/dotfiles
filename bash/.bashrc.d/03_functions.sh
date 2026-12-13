@@ -7,27 +7,27 @@ open() {
 
 # Run yq in docker container
 yq() {
-  docker run --rm -i -w /workdir -v "${PWD}":/workdir mikefarah/yq "$@"
+  "${CONTAINER_RUNTIME:-docker}" run --rm -i -w /workdir -v "${PWD}":/workdir mikefarah/yq "$@"
 }
 
 # Run jq in docker container
 jq() {
-  docker run --rm -i -w /workdir -v "${PWD}":/workdir ghcr.io/jqlang/jq "$@"
+  "${CONTAINER_RUNTIME:-docker}" run --rm -i -w /workdir -v "${PWD}":/workdir ghcr.io/jqlang/jq "$@"
 }
 
 # Run hadolint in docker container
 hadolint() {
-  docker run --rm -i hadolint/hadolint hadolint "$@"
+  "${CONTAINER_RUNTIME:-docker}" run --rm -i hadolint/hadolint hadolint "$@"
 }
 
 # Run shellcheck in docker container
 shellcheck() {
-  docker run --rm -i -w /mnt -v "${PWD}:/mnt" koalaman/shellcheck:stable "$@"
+  "${CONTAINER_RUNTIME:-docker}" run --rm -i -w /mnt -v "${PWD}:/mnt" koalaman/shellcheck:stable "$@"
 }
 
 # Run kustomize in docker container
 kustomize() {
-  docker run --rm -i -w /workdir -v "${PWD}:/workdir" registry.k8s.io/kustomize/kustomize:v5.8.1 "$@"
+  "${CONTAINER_RUNTIME:-docker}" run --rm -i -w /workdir -v "${PWD}:/workdir" registry.k8s.io/kustomize/kustomize:v5.8.1 "$@"
 }
 
 # Run terraform in docker container

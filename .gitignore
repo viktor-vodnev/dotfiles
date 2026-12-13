@@ -1,0 +1,9 @@
+# Editor and OS artifacts
+*.swp
+*~
+.DS_Store
+
+# Local secrets; see "Local overrides" in README
+.env
+.env.*
+*.local

@@ -1,0 +1,5 @@
+# Copy to ~/.bashrc.local (never committed to git) and fill in real values.
+# chmod 600 recommended when storing secrets.
+
+# export JOPLIN_API_TOKEN=...        # e.g. Joplin MCP
+# export CONTAINER_RUNTIME=podman    # machine-specific preference

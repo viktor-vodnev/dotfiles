@@ -18,6 +18,13 @@ stow -t ~ bash vim
 ```
 The `*/` glob limits the call to package directories, so top-level files like this README are skipped. Stow refuses to overwrite existing files, so conflicting ones (e.g. a stock `~/.bashrc`) have to be removed first.
 
+# Local overrides
+Secrets and per-machine settings are not tracked in this repository. The bash package sources `~/.bashrc.local` last. To get started:
+```bash
+cp ~/.bashrc.local.example ~/.bashrc.local && chmod 600 ~/.bashrc.local
+```
+Then fill in the real values.
+
 # Components
 - vim
 - tmux

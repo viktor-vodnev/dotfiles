@@ -24,3 +24,4 @@ The `*/` glob limits the call to package directories, so top-level files like th
 - bash
 - starship
 - git
+- ghostty

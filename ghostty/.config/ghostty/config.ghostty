@@ -1,1 +1,3 @@
 theme = light:Horizon Bright,dark:Horizon
+maximize = true
+bell-features = no-attention,system,title,border,no-audio

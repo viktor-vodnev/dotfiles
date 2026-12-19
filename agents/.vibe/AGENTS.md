@@ -14,6 +14,7 @@ A project's own AGENTS.md takes precedence over this file.
 
 - Unless a version is explicitly specified, always look up the current latest stable version of a package, language, or tool before using or generating a version number. Verify against the official registry, documentation, or release notes; do not rely on memory.
 - When a version is specified (by me or by the project's config or lockfile), use exactly that version. Do not upgrade it silently.
+- Never install packages or dependencies without asking me first — this includes system packages (e.g., `apt install`, `brew install`) and project dependencies (e.g., `npm install`, `pip install`, `cargo add`).
 
 ## Code changes
 

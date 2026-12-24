@@ -1,1 +1,1 @@
-../../.vibe/AGENTS.md
+../../AGENTS.md

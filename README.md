@@ -26,7 +26,9 @@ cp ~/.bashrc.local.example ~/.bashrc.local && chmod 600 ~/.bashrc.local
 Then fill in the real values.
 
 # Global agent instructions
-The `agents` package provisions a global AGENTS.md (`agents/.vibe/AGENTS.md`) to coding agents: Vibe (`~/.vibe/AGENTS.md`), Zed (`~/.config/zed/AGENTS.md`) and pi (`~/.pi/agent/AGENTS.md`).
+The `agents` package provisions a global AGENTS.md (`agents/AGENTS.md`) to coding agents: Vibe (`~/.vibe/AGENTS.md`), Zed (`~/.config/zed/AGENTS.md`) and pi (`~/.pi/agent/AGENTS.md`).
+
+Each agent gets a symlink to the shared file. The `agents/.stow-local-ignore` file keeps the shared file itself out of the home directory.
 
 Install an agent before running `stow`; otherwise stow links the tool's whole config directory into this repository.
 

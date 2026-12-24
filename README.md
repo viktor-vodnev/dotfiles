@@ -26,11 +26,12 @@ cp ~/.bashrc.local.example ~/.bashrc.local && chmod 600 ~/.bashrc.local
 Then fill in the real values.
 
 # Global agent instructions
-The `agents` package provisions a global AGENTS.md (`agents/.vibe/AGENTS.md`) to coding agents: Vibe (`~/.vibe/AGENTS.md`) and Zed (`~/.config/zed/AGENTS.md`).
+The `agents` package provisions a global AGENTS.md (`agents/.vibe/AGENTS.md`) to coding agents: Vibe (`~/.vibe/AGENTS.md`), Zed (`~/.config/zed/AGENTS.md`) and pi (`~/.pi/agent/AGENTS.md`).
 
-TODO: link the same file for further agents after installing them (an earlier link makes stow link the tool's whole config directory into this repository):
+Install an agent before running `stow`; otherwise stow links the tool's whole config directory into this repository.
+
+TODO: link the same file for further agents after installing them:
 - OpenCode: `~/.config/opencode/AGENTS.md`
-- pi: `~/.pi/agent/AGENTS.md`
 
 # Components
 - vim
